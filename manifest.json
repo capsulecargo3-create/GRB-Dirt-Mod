@@ -1,5 +1,5 @@
 {
-  "version": "1.6",
+  "version": "1.7",
   "base": {
     "modCustomUI/UW11_BodyAtlas.buf": "f8c8ca8d8333d9e48346da80c64d76331b7c2a508bc4b472077c121b870c9172",
     "modCustomUI/UW11_NativeWeather.ini": "335bbfda4635033ce7ed32f9ec4baacb05f1a93c0ea060ed0242e9c81c0486e7",
@@ -303,7 +303,11 @@
     "ShaderFixes/fe83afda0cdaa2ab-ps.bin": "7646f37d1fbd8d7f60297cb67e1abaed4f84fc5a8d075d77221d9d34ee6dc7b2",
     "ShaderFixes/ff174094d43a1da2-ps.bin": "9bc44ffb7b7609de4461c4f467a3e08132637bb39f8557d1e615c66e0c0a0b48",
     "ShaderFixes/ff885e5100a82714-ps.bin": "3ee101a8e21addf57ac79512334031388d89cecaf9db5d10cece9f49f9007c0e",
-    "ShaderFixes/fffbdb0868c8a83c-ps.bin": "62315991fae5e0edcb0ade2e9e8c0fe2a2ec03887ac87ea7519694372ba623d5"
+    "ShaderFixes/fffbdb0868c8a83c-ps.bin": "62315991fae5e0edcb0ade2e9e8c0fe2a2ec03887ac87ea7519694372ba623d5",
+    "modCustomUI/DirtMenu.ini": "a0be17772753f83f8fdfbf52fc4fc3d95a37d2dd072e7e3b63cd2b40e825b4fb",
+    "modCustomUI/DirtMenuAtlas.dds": "3b05309a123d1ad8bbd6b04b03cd9c753020a85da74372e7183c72907efe478e",
+    "modCustomUI/DirtMenuPS.hlsl": "b60f343b3c096ced645911a5bbf40d3210b4c92d4c09ed7deeb646bcc8a1849d",
+    "modCustomUI/DirtMenuVS.hlsl": "d4e452bb04a971c621827073d4725e37a50bfb040e268e93849ac567aa36a3ac"
   },
   "optional_hd": {
     "2K": {

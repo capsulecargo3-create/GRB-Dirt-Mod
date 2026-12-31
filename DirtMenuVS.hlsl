@@ -1,0 +1,1 @@
+struct Out { float4 pos:SV_Position; float2 uv:TEXCOORD0; }; Out main(uint v:SV_VertexID) { Out o; o.uv=float2(v>>1,v&1); float2 xy=float2(0.33,0.13)+o.uv*float2(0.34,0.74); o.pos=float4(xy*float2(2,-2)+float2(-1,1),0,1);return o; }
